@@ -45,7 +45,7 @@ src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 ## Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react">
+<img src="https://skillicons.dev/icons?i=html,css,javascript,react,next js, bootstrap">
 </p>
 
 
@@ -69,28 +69,37 @@ src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
 
 ## 🔐 Authentication System
-
-Tech:   
-Features:
-- User Login
-- Signup
-- Form Validation
 - JWT Authentication
+- Password Hashing ( bcrypt , Argon2 )
+- OTP Verification
+- API Security
 
+## 🔌 API Development
+- REST APIs
+- CRUD Operations
+- Axios
+- API Integration
+- HTTP Methods & Status Codes
+- Input Validation
 
----
+## 🧰 Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm">
+</p>
 
-## 🛒 MERN E-Commerce Application
+## ☁️ Cloud & Deployment
+<p>
+  <img src="https://skillicons.dev/icons?i=vercel,netlify,docker,aws">
+</p>
 
-Tech: 
-Features:
-- Product Listing
-- Cart System
-- User Authentication
+## 🧪 Testing & Code Quality
+<p>
+  <img src="https://skillicons.dev/icons?i=jest">
+</p>
 
-
----
-
+## 💳 Third-Party Integrations
+- Cloudinary
+- Nodemailer
 # 📊 GitHub Analytics
 
 
