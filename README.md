@@ -45,7 +45,7 @@ src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 ## Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react,next js, bootstrap">
+<img src="https://skillicons.dev/icons?i=html,css,javascript,react,nextjs,bootstrap">
 </p>
 
 
@@ -55,6 +55,10 @@ src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb">
 </p>
 
+## 🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis">
+</p>
 
 ## Tools
 
@@ -63,12 +67,15 @@ src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 </p>
 
 
----
 
 # 🚀 Featured Projects
 
 
-## 🔐 Authentication System
+
+## 🔐 Authentication & Security
+<p>
+  <img src="https://skillicons.dev/icons?i=firebase">
+</p>
 - JWT Authentication
 - Password Hashing ( bcrypt , Argon2 )
 - OTP Verification
@@ -98,6 +105,9 @@ src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 </p>
 
 ## 💳 Third-Party Integrations
+<p>
+  <img src="https://skillicons.dev/icons?i=cloudflare">
+</p>
 - Cloudinary
 - Nodemailer
 # 📊 GitHub Analytics
